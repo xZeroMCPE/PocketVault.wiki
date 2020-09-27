@@ -7,7 +7,7 @@ Make sure you're using the latest version of PocketVault, ask your users to do t
 To utilize PocketVault API/its core, you should check if it's installed/enabled, I recommend you add a `softdepend` instead of a regular `depend`, so that way, you can show your own custom error message if PocketVault is not installed, instead of using depend, as you won't be able to do anything at all. 
 
 Let's add it to your `plugin.yml`, should look exactly like this:
-```
+```yml
 name: TestPlugin
 version: 1.0.0
 api: 3.2.0
@@ -18,7 +18,7 @@ softdepend:
 
 Now on your `onEnable` method, it should look something like this:
 
-```
+```php
    public function onEnable()
     {
         if(($plugin = $this->getServer()->getPluginManager()->getPlugin("PocketVault")) !== null and $plugin->isEnabled()){
