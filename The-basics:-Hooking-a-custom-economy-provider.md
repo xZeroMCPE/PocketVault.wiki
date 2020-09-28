@@ -6,7 +6,7 @@ all your Z's are temporary (for the sake of my time...., you can do that on your
 $vault = /*Assuming this is your vault instance*/
 
 try {
-   PocketVault::getInstance()->getProviderManager()->addProvider(new ZeroEconomy());
+   $vault->getProviderManager()->addProvider(new ZeroEconomy());
   } catch (\Exception $e) {
    var_dump("There was an error while trying to register ZeroCoins economy");
 }
