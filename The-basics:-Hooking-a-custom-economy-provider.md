@@ -1,6 +1,6 @@
 Now that you know how to grab an instance of PocketVault, you can start creating your own economy provider with the support of PocketVault. 
 Let's say I am making an economy plugin, called `ZeroCoins`, my currency symbol will be `Z`, my currency won't save any Z's on shutdown,
-all your Z's are temporary. And everyone has an initial Z's of 300 bandz.
+all your Z's are temporary (for the sake of my time...., you can do that on your own, maybe saving it on a plain YML, JSON, or more advance, MySQL, etc). And everyone has an initial Z's of 300 bandz.
 
 ```php
 $vault = /*Assuming this is your vault instance*/
